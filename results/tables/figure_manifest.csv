@@ -1,0 +1,9 @@
+figure,dpi,format
+figure_4_1_yield_distribution.png,300,PNG
+figure_4_2_missingness.png,300,PNG
+figure_4_3_correlation_heatmap.png,300,PNG
+figure_4_4_yield_by_state.png,300,PNG
+figure_4_5_yield_trends.png,300,PNG
+figure_4_6_features_by_class.png,300,PNG
+figure_4_7_partition_diagnostics.png,300,PNG
+figure_4_8_study_area.png,300,PNG

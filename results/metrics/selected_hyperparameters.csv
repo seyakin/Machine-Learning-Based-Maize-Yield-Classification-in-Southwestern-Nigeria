@@ -1,0 +1,11 @@
+model,specification,best_parameters,best_search_macro_f1
+Logistic Regression,core,"{""C"": 0.03162277660168379, ""class_weight"": ""balanced""}",0.5816268646575552
+Decision Tree,core,"{""ccp_alpha"": 0.01, ""class_weight"": null, ""criterion"": ""gini"", ""max_depth"": 2, ""min_samples_leaf"": 10, ""min_samples_split"": 10}",0.5400745489236538
+Random Forest,core,"{""class_weight"": null, ""max_depth"": 5, ""max_features"": 0.7, ""min_samples_leaf"": 6, ""min_samples_split"": 10, ""n_estimators"": 400}",0.6039150758655403
+Support Vector Machine,core,"{""C"": 10.0, ""class_weight"": ""balanced"", ""degree"": 3, ""gamma"": ""auto"", ""kernel"": ""poly""}",0.5799145837535931
+XGBoost,core,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.02, ""max_depth"": 2, ""min_child_weight"": 1, ""n_estimators"": 200, ""reg_alpha"": 0.5, ""reg_lambda"": 5.0, ""subsample"": 1.0}",0.6203386470197616
+Logistic Regression,extended,"{""C"": 0.03162277660168379, ""class_weight"": ""balanced""}",0.5581665885502203
+Decision Tree,extended,"{""ccp_alpha"": 0.01, ""class_weight"": null, ""criterion"": ""gini"", ""max_depth"": 2, ""min_samples_leaf"": 10, ""min_samples_split"": 10}",0.5400745489236538
+Random Forest,extended,"{""class_weight"": ""balanced_subsample"", ""max_depth"": 3, ""max_features"": 0.7, ""min_samples_leaf"": 6, ""min_samples_split"": 2, ""n_estimators"": 400}",0.6114514425298739
+Support Vector Machine,extended,"{""C"": 10.0, ""class_weight"": ""balanced"", ""degree"": 3, ""gamma"": ""auto"", ""kernel"": ""poly""}",0.5956442433841814
+XGBoost,extended,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.02, ""max_depth"": 2, ""min_child_weight"": 1, ""n_estimators"": 200, ""reg_alpha"": 0.5, ""reg_lambda"": 5.0, ""subsample"": 1.0}",0.6310727925898204

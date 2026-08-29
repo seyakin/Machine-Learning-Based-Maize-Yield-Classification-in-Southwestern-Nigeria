@@ -1,0 +1,180 @@
+{
+  "advisory_physical_ranges": {
+    "humidity": {
+      "maximum": 100.0,
+      "minimum": 0.0
+    },
+    "nitrogen": {
+      "maximum": 15.0,
+      "minimum": 0.0
+    },
+    "phosphorus": {
+      "maximum": 250.0,
+      "minimum": 0.0
+    },
+    "potassium": {
+      "maximum": 1500.0,
+      "minimum": 0.0
+    },
+    "rainfall": {
+      "maximum": 4000.0,
+      "minimum": 0.0
+    },
+    "soil_ph": {
+      "maximum": 10.0,
+      "minimum": 3.0
+    },
+    "temperature": {
+      "maximum": 45.0,
+      "minimum": 10.0
+    }
+  },
+  "allowed_states": [
+    "Ekiti",
+    "Lagos",
+    "Ogun",
+    "Ondo",
+    "Osun",
+    "Oyo"
+  ],
+  "categorical_features": [
+    "state"
+  ],
+  "class_codes": {
+    "High": 2,
+    "Low": 0,
+    "Moderate": 1
+  },
+  "class_labels": [
+    "Low",
+    "Moderate",
+    "High"
+  ],
+  "code_commit": "97300bedd93a3c0a45f8fb8bb634c7d2552e0392",
+  "deployment_fit_rows": 150,
+  "deployment_refit_after_evaluation": true,
+  "development_rows_for_selection": 120,
+  "external_validation_metrics": {
+    "accuracy": 0.23387096774193547,
+    "average_precision_macro": 0.35554957180740904,
+    "balanced_accuracy": 0.3412167542602325,
+    "f1_macro": 0.2482171612606395,
+    "f1_weighted": 0.2831541218637993,
+    "log_loss": 1.335848877546541,
+    "multiclass_brier_score": 0.8083198801790729,
+    "n": 124.0,
+    "precision_macro": 0.39074361628709453,
+    "precision_weighted": 0.6286962365591398,
+    "recall_macro": 0.3412167542602325,
+    "recall_weighted": 0.23387096774193547,
+    "roc_auc_macro_ovr": 0.4692636368271323,
+    "validation": "external_grow_africa"
+  },
+  "feature_order": [
+    "nitrogen",
+    "phosphorus",
+    "potassium",
+    "temperature",
+    "humidity",
+    "soil_ph",
+    "rainfall",
+    "state"
+  ],
+  "feature_specification": "extended",
+  "independent_evaluation_fit_rows": 120,
+  "independent_test_metrics": {
+    "accuracy": 0.6666666666666666,
+    "average_precision_macro": 0.6379277325321481,
+    "balanced_accuracy": 0.6707070707070707,
+    "f1_macro": 0.6634768740031898,
+    "f1_weighted": 0.6634768740031897,
+    "log_loss": 0.9416790619712551,
+    "multiclass_brier_score": 0.5447102608109885,
+    "n": 30.0,
+    "precision_macro": 0.6722222222222222,
+    "precision_weighted": 0.6772222222222222,
+    "recall_macro": 0.6707070707070707,
+    "recall_weighted": 0.6666666666666666,
+    "roc_auc_macro_ovr": 0.7127019991055078
+  },
+  "independent_test_rows": 30,
+  "intended_use": "Research and decision support for classifying maize yield conditions in Southwestern Nigeria from the stated soil and seasonal climate inputs.",
+  "limitations": [
+    "The primary sample contains 150 ecological state year observations and is not a farm level causal model.",
+    "Static state soil summaries do not represent within state field variation or annual soil change.",
+    "Inputs are complete April to October seasonal summaries, so outputs are retrospective classifications rather than early season forecasts.",
+    "The deployment artifact was refit on all 150 records after evaluation; reported independent test metrics describe the development fitted pipeline before that refit.",
+    "Predictions outside observed ranges, states, or climatic regimes require caution and local validation.",
+    "The application predicts a yield class, not an exact yield or agronomic prescription."
+  ],
+  "model_sha256": "108efd999c8086bc2ecbfcb12f698af45d659bcba23da5cddf14da1dbc17f0ac",
+  "numeric_features": [
+    "nitrogen",
+    "phosphorus",
+    "potassium",
+    "temperature",
+    "humidity",
+    "soil_ph",
+    "rainfall"
+  ],
+  "observed_training_ranges": {
+    "humidity": {
+      "maximum": 91.15828571428573,
+      "minimum": 79.60928571428572
+    },
+    "nitrogen": {
+      "maximum": 1.5599814183292713,
+      "minimum": 0.9347923344020316
+    },
+    "phosphorus": {
+      "maximum": 8.025013499434122,
+      "minimum": 7.166169912567651
+    },
+    "potassium": {
+      "maximum": 72.69979369959579,
+      "minimum": 65.68633104092515
+    },
+    "rainfall": {
+      "maximum": 2237.446,
+      "minimum": 631.43
+    },
+    "soil_ph": {
+      "maximum": 6.1,
+      "minimum": 5.5
+    },
+    "temperature": {
+      "maximum": 26.66,
+      "minimum": 24.37142857142857
+    }
+  },
+  "outcome_definition": "Low, Moderate, or High maize yield class in tonnes per hectare",
+  "random_seed": 20260827,
+  "schema_version": "1.0",
+  "selected_cv_mean_macro_f1": 0.6114514425298739,
+  "selected_cv_mean_roc_auc": 0.7504317352471658,
+  "selected_model": "Random Forest",
+  "software_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.13",
+    "scikit_learn": "1.8.0",
+    "streamlit": "1.62.0",
+    "xgboost": "3.4.1"
+  },
+  "source_code_sha256": "e82f9fcd79f2f49edc39475ae145993d14a43eccd777335083040d8f33306d44",
+  "source_manifest_sha256": "511a8e1a24c7694a8c5a270cf8e126e9cf6c92ea9a7306a3d9656b621d76bd59",
+  "study_title": "Machine Learning Based Maize Yield Classification in Southwestern Nigeria",
+  "training_rows": 150,
+  "training_years": [
+    1999,
+    2023
+  ],
+  "yield_thresholds_tonnes_per_hectare": {
+    "low_upper": 1.6212138412750865,
+    "moderate_upper": 2.0613923432728463,
+    "quantiles": [
+      0.3333333333333333,
+      0.6666666666666666
+    ]
+  }
+}

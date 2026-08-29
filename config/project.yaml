@@ -1,0 +1,13 @@
+random_seed: 20260827
+primary_start_year: 1999
+primary_end_year: 2023
+primary_test_years: [1999, 2004, 2009, 2014, 2019]
+cv_folds: 5
+growing_season_months: [4, 5, 6, 7, 8, 9, 10]
+sensitivity_season_months: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+temporal_training_end_year: 2019
+temporal_test_start_year: 2020
+bootstrap_replicates: 2000
+search_iterations: 15
+output_root: results
+

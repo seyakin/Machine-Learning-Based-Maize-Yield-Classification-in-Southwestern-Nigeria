@@ -1,0 +1,12 @@
+{
+  "model": "Random Forest",
+  "specification": "extended",
+  "mean_macro_f1": 0.6114514425298739,
+  "std_macro_f1": 0.09625322872413461,
+  "mean_roc_auc": 0.7504317352471658,
+  "std_roc_auc": 0.07907796072685036,
+  "complexity_rank": 3,
+  "search_candidates": 15,
+  "one_standard_error_threshold": 0.5995136690412167,
+  "eligible_models": 4
+}

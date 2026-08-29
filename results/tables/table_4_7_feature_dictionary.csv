@@ -1,0 +1,11 @@
+variable,role,unit,source,transformation
+maize_yield_t_ha,outcome,tonnes per hectare,GROW Africa HarvestStat,none after source harmonisation
+nitrogen,predictor,g/kg,iSDAsoil,none after source harmonisation
+phosphorus,predictor,ppm,iSDAsoil,none after source harmonisation
+potassium,predictor,ppm,iSDAsoil,none after source harmonisation
+temperature,predictor,degrees Celsius,NASA POWER,none after source harmonisation
+humidity,predictor,percent,NASA POWER,none after source harmonisation
+soil_ph,predictor,pH units,iSDAsoil,none after source harmonisation
+rainfall,predictor,"mm, April to October",NASA POWER,none after source harmonisation
+state,extended model categorical predictor,category,GROW Africa and geoBoundaries,one hot encoding inside each fold
+harvest_year,grouping and partition only,year,GROW Africa,excluded from model predictors

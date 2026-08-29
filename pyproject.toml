@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "southwest-maize-yield"
+version = "1.0.0"
+description = "Reproducible multiclass maize yield prediction for Southwestern Nigeria"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "pandas==2.2.3",
+  "numpy==2.3.5",
+  "scikit-learn==1.8.0",
+  "xgboost==3.4.1",
+  "geopandas==1.1.4",
+  "rasterio==1.5.1",
+  "shapely==2.1.2",
+  "requests==2.34.2",
+  "PyYAML==6.0.3",
+  "matplotlib==3.10.8",
+  "seaborn==0.13.2",
+  "joblib==1.5.3",
+  "openpyxl==3.1.5",
+  "pyarrow==25.0.1",
+  "streamlit==1.62.0",
+  "plotly==7.0.0",
+  "scipy==1.17.0",
+  "python-docx==1.2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "pytest-cov>=7.0", "reportlab==4.4.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = [
+  "ignore:The dataset's nodata attribute is shadowing the alpha band:UserWarning",
+]

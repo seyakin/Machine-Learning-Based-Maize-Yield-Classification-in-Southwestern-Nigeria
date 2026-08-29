@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store
+data/raw/GROW-Africa-Database.zip
+data/raw/GROW-Africa-Database/
+data/raw/.GROW*
+data/raw/*.tif
+thesis/reference_render/
+thesis/assets/thesis_assets_montage.png
+thesis/rendered/
+dist/
+build/
+*.egg-info/

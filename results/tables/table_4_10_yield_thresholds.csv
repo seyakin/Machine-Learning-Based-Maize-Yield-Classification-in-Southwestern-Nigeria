@@ -1,0 +1,4 @@
+yield_class,development_derived_rule_t_ha
+Low,yield <= 1.621214
+Moderate,1.621214 < yield <= 2.061392
+High,yield > 2.061392

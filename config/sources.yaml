@@ -1,0 +1,75 @@
+sources:
+  grow_africa:
+    title: GROW Africa Database version 1.0
+    url: https://zenodo.org/api/records/14961637/files/GROW-Africa-Database.zip/content
+    doi: 10.5281/zenodo.14961637
+    licence: Creative Commons Attribution 4.0 International
+    retrieved_on: 2026-08-28
+    checksum_type: MD5
+    checksum: e7c5b8d4783ab5bfee23ae143203b1af
+    units: tonnes per hectare
+    spatial_resolution: administrative unit and georeferenced observations
+    temporal_coverage: source dependent; primary panel 1999 to 2023
+    transformation: Southwest Nigeria maize filter; canonical units retained
+  geoboundaries:
+    title: geoBoundaries Nigeria ADM1 gbOpen
+    url: https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1.geojson
+    doi: 10.1371/journal.pone.0231866
+    licence: Creative Commons Attribution 4.0 International
+    retrieved_on: 2026-08-28
+    sha256: 64fa218ac3d453cc1e66412ff461c5dfa1a4a1ade0da93b239a9891b587d28f9
+    units: geographic coordinates
+    spatial_resolution: Nigerian first order administrative boundaries
+    temporal_coverage: current release at retrieval
+    transformation: subset to Ekiti, Lagos, Ogun, Ondo, Osun, and Oyo
+  isdasoil_nitrogen:
+    title: iSDAsoil total nitrogen 0 to 20 centimetres
+    url: https://isdasoil.s3.amazonaws.com/soil_data/nitrogen_total/nitrogen_total.tif
+    doi: 10.1038/s41598-021-85639-y
+    licence: Creative Commons Attribution 4.0 International
+    retrieved_on: 2026-08-28
+    units: grams per kilogram
+    spatial_resolution: 30 metres; sampled from a factor 32 COG overview
+    temporal_coverage: static prediction product
+    transformation: exp(encoded value divided by 100) minus 1
+  isdasoil_phosphorus:
+    title: iSDAsoil extractable phosphorus 0 to 20 centimetres
+    url: https://isdasoil.s3.amazonaws.com/soil_data/phosphorous_extractable/phosphorous_extractable.tif
+    doi: 10.1038/s41598-021-85639-y
+    licence: Creative Commons Attribution 4.0 International
+    retrieved_on: 2026-08-28
+    units: parts per million
+    spatial_resolution: 30 metres; sampled from a factor 32 COG overview
+    temporal_coverage: static prediction product
+    transformation: exp(encoded value divided by 10) minus 1
+  isdasoil_potassium:
+    title: iSDAsoil extractable potassium 0 to 20 centimetres
+    url: https://isdasoil.s3.amazonaws.com/soil_data/potassium_extractable/potassium_extractable.tif
+    doi: 10.1038/s41598-021-85639-y
+    licence: Creative Commons Attribution 4.0 International
+    retrieved_on: 2026-08-28
+    units: parts per million
+    spatial_resolution: 30 metres; sampled from a factor 32 COG overview
+    temporal_coverage: static prediction product
+    transformation: exp(encoded value divided by 10) minus 1
+  isdasoil_ph:
+    title: iSDAsoil pH 0 to 20 centimetres
+    url: https://isdasoil.s3.amazonaws.com/soil_data/ph/ph.tif
+    doi: 10.5281/zenodo.4220290
+    licence: Creative Commons Attribution 4.0 International
+    retrieved_on: 2026-08-28
+    units: pH units
+    spatial_resolution: 30 metres; sampled from a factor 32 COG overview
+    temporal_coverage: static prediction product
+    transformation: encoded value divided by 10
+  nasa_power:
+    title: NASA POWER Monthly Regional Agroclimatology
+    url: https://power.larc.nasa.gov/api/temporal/monthly/regional
+    doi: 10.1175/BAMS-D-14-00158.1
+    licence: United States Government open data
+    retrieved_on: 2026-08-28
+    units: degrees Celsius, percent, and millimetres
+    spatial_resolution: 0.5 degree latitude by 0.625 degree longitude grid
+    temporal_coverage: 1999 to 2023
+    transformation: state grid mean; April to October mean or precipitation total
+

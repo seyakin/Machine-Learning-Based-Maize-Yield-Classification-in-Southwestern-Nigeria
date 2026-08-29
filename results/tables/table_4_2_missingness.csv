@@ -1,0 +1,17 @@
+variable,missing_count,missing_percent
+grow_l1_gid,0,0.0
+harvest_year,0,0.0
+humidity,0,0.0
+maize_yield_t_ha,0,0.0
+nitrogen,0,0.0
+phosphorus,0,0.0
+potassium,0,0.0
+power_grid_cells,0,0.0
+rainfall,0,0.0
+soil_ph,0,0.0
+split,0,0.0
+state,0,0.0
+temperature,0,0.0
+yield_class,0,0.0
+yield_quality_flag,0,0.0
+yield_source,0,0.0

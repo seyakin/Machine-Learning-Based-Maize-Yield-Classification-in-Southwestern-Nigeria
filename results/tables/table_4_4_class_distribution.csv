@@ -1,0 +1,7 @@
+split,yield_class,n,percent
+development,High,40,33.33333333333333
+development,Low,40,33.33333333333333
+development,Moderate,40,33.33333333333333
+test,High,9,30.0
+test,Low,10,33.33333333333333
+test,Moderate,11,36.666666666666664
